@@ -1,0 +1,20 @@
+{
+  "name": "graftpunk",
+  "package": "graftpunk-lite[browser]",
+  "version": "1.0.0",
+  "title": "مكتبة graftpunk للغة APL",
+  "description": "مكتبة graftpunk للغة APL. كلمات عربية للغة APL تلف حزمة graftpunk.",
+  "entry": "graftpunk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "graftpunk-lite[browser]"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "graftpunk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-graftpunk"
+}
